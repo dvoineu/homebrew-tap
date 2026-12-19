@@ -1,6 +1,6 @@
 cask "frazia" do
-  version "1.2.3,15"
-  sha256 "4af6e63d66a85357757b765f46cc846f80d5ef946491b633629becd18199ab0e"
+  version "1.2.4,16"
+  sha256 "f4c50cb603e99a5182e55faf5701c16a669b01e82864103c47a343537d42e21d"
 
   url "https://github.com/dvoineu/VoiceHelper-downloads/releases/download/v#{version.csv.first}-build.#{version.csv.second}/Frazia-#{version.csv.first}-#{version.csv.second}-arm64.zip"
   name "Frazia"
